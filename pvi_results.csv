@@ -1,0 +1,27 @@
+product_name,product_category,total_revenue,transaction_count,avg_revenue_per_txn,revenue_score,frequency_score,avg_rev_score,pvi_score,tier
+Latte,Coffee,4471.5,752,5.95,100.0,100.0,14.31,82.86,Star
+Cappuccino,Coffee,3115.0,584,5.33,66.14,75.58,10.24,58.74,Star
+Whole Bean Bag 250g,Merchandise,2489.0,131,19.0,50.52,9.74,100.0,44.1,Star
+Americano,Coffee,2168.0,504,4.3,42.51,63.95,3.48,43.28,Star
+Flat White,Coffee,2168.25,381,5.69,42.51,46.08,12.61,37.96,Star
+Cold Brew,Coffee,1920.0,306,6.27,36.32,35.17,16.41,31.88,Star
+Sandwich,Food,1995.0,182,10.96,38.19,17.15,47.21,31.58,Performer
+Banana Bread,Bakery,1725.5,335,5.15,31.46,39.39,9.06,30.15,Performer
+Chocolate Croissant,Bakery,1640.5,267,6.14,29.34,29.51,15.56,26.65,Performer
+London Fog,Tea,1590.75,287,5.54,28.1,32.41,11.62,26.53,Performer
+Blueberry Muffin,Bakery,1512.0,281,5.38,26.13,31.54,10.57,25.18,Performer
+Chai Latte,Tea,1512.0,264,5.73,26.13,29.07,12.87,24.65,Performer
+Branded Mug,Merchandise,1168.0,73,16.0,17.55,1.31,80.3,23.6,Performer
+Scratch-Made Soup,Food,1520.0,166,9.16,26.33,14.83,35.39,23.54,Standard
+Espresso,Coffee,1242.5,330,3.77,19.41,38.66,0.0,23.23,Standard
+Cinnamon Roll,Bakery,1435.5,232,6.19,24.22,24.42,15.89,22.63,Standard
+Matcha Latte,Tea,1184.5,191,6.2,17.96,18.46,15.96,17.76,Standard
+Reusable Cup,Merchandise,896.0,64,14.0,10.76,0.0,67.17,17.74,Standard
+Cinnamon Twister,Specialty Latte,1144.25,186,6.15,16.95,17.73,15.63,17.0,Standard
+Cardamom Almond Latte,Specialty Latte,1111.5,159,6.99,16.14,13.81,21.14,16.21,Standard
+Jalapeno Cheddar Scone,Bakery,1084.5,160,6.78,15.46,13.95,19.76,15.72,Standard
+Vegan Bliss Bar,Bakery,1042.5,186,5.6,14.41,17.73,12.02,15.26,Review
+Nitrogen Cold Brew,Specialty Latte,992.25,135,7.35,13.16,10.32,23.51,14.09,Review
+Pour Over,Specialty Latte,882.0,137,6.44,10.41,10.61,17.53,11.91,Review
+Gelato (Single),Bakery,598.5,96,6.23,3.33,4.65,16.15,6.42,Review
+Green Tea,Tea,465.0,111,4.19,0.0,6.83,2.76,3.28,Review
